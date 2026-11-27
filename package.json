@@ -1,0 +1,6 @@
+{
+  "name": "navidad-inec",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" }
+}
